@@ -9,9 +9,11 @@ Millions of cricket fans follow live T20 matches while working, studying, or com
 **DUGOUT DOST** is a mobile-first 3D avatar watch-buddy whose emotions mirror a real-time **Drama Meter**:
 - **One Verdict**: `IGNORE`, `GLANCE`, `WATCH NOW`, or `DROP EVERYTHING` (with hysteresis to stop flicker).
 - **One-Line Why**: AI-powered (or deterministic fallback) explanation grounded strictly in live match stats.
-- **My Stakes**: Personalize your Favourite Team + Fantasy Captain (2x) and Vice-Captain (1.5x) for up to a **+25 Drama Score boost**.
+- **My Stakes & Live Fantasy Points**: Personalize your Favourite Team + Fantasy Captain (2x) and Vice-Captain (1.5x) for up to a **+25 Drama Score boost** and live fantasy points tracking.
 - **20-Second "Catch Me Up"**: Pick 2, 5, or 10 overs missed for a ~40-word persona-voiced recap grounded strictly in real ball events.
-- **Voice & Text Q&A**: Push-to-talk (Groq Whisper / Web Speech API) or text questions grounded in the last 30 deliveries and a 64-term cricket glossary.
+- **Voice & Text Q&A + Browsable Glossary**: Push-to-talk (Groq Whisper / Web Speech API) or text questions grounded in the last 30 deliveries and a searchable 64-term cricket glossary drawer.
+- **Win % & Manhattan Timeline + Scorecard**: Interactive SVG win-probability chart with Moment Cards, an over-by-over Manhattan bar chart toggle, and a full live batting/bowling scorecard drawer.
+- **Solo-Watch Reaction Bar & Tab Alerts**: One-tap crowd reactions (`SIX!`, `WICKET!`, `UMPIRING?!`, `CLUTCH!`) with WebAudio synth and automatic browser tab-title flash alerts when high drama hits.
 - **Boss-Safe Mode (`B`)**: Instantly disguises the entire app as `Q3_Budget_Review.xlsx`, hides the avatar, mutes audio, and swaps the tab title and favicon.
 
 ---
@@ -52,7 +54,7 @@ Verdicts apply a **4-point downward hysteresis band** (`<25 IGNORE`, `25–54 GL
 ## Avatar & Animation Pipeline
 - **Lazy Loading**: `@react-three/fiber`, `@react-three/drei`, and `three` are loaded via `next/dynamic(..., { ssr: false })` only after first paint, keeping the initial bundle fast.
 - **Assets**:
-  - `/public/avatars/avatar-a.glb` and `/public/avatars/avatar-b.glb` (Avaturn 52-joint Mixamo-style rigs, no morph targets, no eye bones).
+  - `/public/avatars/avatar-a.glb` (Avaturn 52-joint Mixamo-style rig, no morph targets, no eye bones).
   - `/public/animations/emotes.glb` (11 shared skeletal animation clips: `Idle`, `HappyIdle`, `SadIdle`, `Angry`, `Defeated`, `Surprised`, `DismissingGesture`, `TalkingOne`, `TalkingTwo`, `TalkingThree`, `ThoughtfulHeadShake`).
 - **Clip Sanitizer (`src/lib/avatar/clipSanitizer.ts`)**: Before binding to `THREE.AnimationMixer`, every clip strips `.position` and `.scale` tracks (preserving `.quaternion` only) and drops tracks for bones absent on the avatar (e.g. eyes, finger-4 joints, `HeadTop_End`, toe-ends) for zero `PropertyBinding` warnings. `Hips` is clamped to rest position so the avatar never sinks or drifts.
 - **Emotion & Speaking Mapping**:
@@ -63,7 +65,7 @@ Verdicts apply a **4-point downward hysteresis band** (`<25 IGNORE`, `25–54 GL
 ---
 
 ## Plugging In a Real Match Feed
-`src/lib/sim/index.ts` implements the `MatchFeed` interface (`getScenarios()`, `getScenario(id)`). To connect a real cricket ball-by-ball API later, implement `MatchFeed` against your live provider's polling/WebSocket adapter and pass `BallEvent` snapshots into `winProbability`, `dramaScore`, `verdictWithHysteresis`, `detectMoments`, and `mapEmotion`.
+`src/lib/sim/index.ts` implements the `MatchFeed` interface (`getScenarios()`, `getScenario(id)`), with a drop-in adapter skeleton in `src/lib/sim/liveFeedAdapter.ts`. To connect a real cricket ball-by-ball API later, implement `MatchFeed` against your live provider's polling/WebSocket adapter and pass `BallEvent` snapshots into `winProbability`, `dramaScore`, `verdictWithHysteresis`, `detectMoments`, and `mapEmotion`.
 
 ---
 
