@@ -1,0 +1,451 @@
+[
+  {
+    "term": "DRS (Decision Review System)",
+    "aliases": ["drs", "review", "decision review system", "umpire call", "ball tracking", "ultraedge", "snicko"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "A video-replay challenge system teams use to ask the TV umpire to overturn an on-field out or not-out call using ball-tracking and edge-detection.",
+    "analogy": "Like VAR in football or a coach's challenge in basketball — each team gets limited challenges per innings."
+  },
+  {
+    "term": "Powerplay",
+    "aliases": ["powerplay", "power play", "pp", "fielding restrictions", "first 6 overs"],
+    "category": "T20 Format",
+    "simpleDefinition": "The first 6 overs of a T20 innings when only 2 fielders are allowed outside the 30-yard inner circle, encouraging batters to hit over the top.",
+    "analogy": "Like an open-ice advantage in hockey — the defense is pulled inward, leaving huge gaps in the outfield."
+  },
+  {
+    "term": "Free Hit",
+    "aliases": ["free hit", "freehit", "no ball penalty"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "A bonus delivery awarded after a bowler bowls a no-ball, where the batter cannot be dismissed bowled, caught, or LBW (only run-out applies).",
+    "analogy": "Like a penalty shot with zero risk of striking out — the batter gets a free swing for the fences."
+  },
+  {
+    "term": "Super Over",
+    "aliases": ["super over", "superover", "tiebreaker", "eliminator"],
+    "category": "T20 Format",
+    "simpleDefinition": "A sudden-death 1-over (6-ball) shootout played when a T20 match finishes in a tie, with each team getting up to 2 wickets.",
+    "analogy": "Like overtime penalty kicks in soccer — 6 balls each to decide the winner."
+  },
+  {
+    "term": "Duckworth-Lewis-Stern (DLS)",
+    "aliases": ["dls", "duckworth lewis", "duckworth-lewis", "rain target", "par score"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "A mathematical formula that recalculates a fair chase target when rain or bad light shortens a match, factoring in overs and wickets remaining.",
+    "analogy": "Like prorating a marathon race if a storm cuts the route short — it adjusts the finish line fairly based on how much energy and time were left."
+  },
+  {
+    "term": "Net Run Rate (NRR)",
+    "aliases": ["nrr", "net run rate", "run rate tiebreaker"],
+    "category": "Tournament Math",
+    "simpleDefinition": "A tournament tiebreaker calculated as a team's average runs scored per over minus average runs conceded per over across the competition.",
+    "analogy": "Like goal difference in a football league table — winning big or losing narrowly helps your tiebreaker."
+  },
+  {
+    "term": "Fantasy Captain & Vice-Captain Points",
+    "aliases": ["fantasy captain", "captain points", "vice captain", "2x", "1.5x", "fantasy"],
+    "category": "Fantasy Cricket",
+    "simpleDefinition": "In fantasy cricket, your chosen Captain earns 2x points and your Vice-Captain earns 1.5x points for every run, boundary, catch, and wicket.",
+    "analogy": "Like putting a double-points multiplier token on your star player — every run they score counts twice for you."
+  },
+  {
+    "term": "LBW (Leg Before Wicket)",
+    "aliases": ["lbw", "leg before", "plumb", "leg before wicket"],
+    "category": "Dismissals",
+    "simpleDefinition": "A batter is out LBW if the ball hits their body (usually pads) and the umpire judges it would have gone on to hit the stumps.",
+    "analogy": "Like a goalkeeper blocking a goal with their legs when they aren't allowed to use them — using pads instead of the bat to save the stumps."
+  },
+  {
+    "term": "No-Ball",
+    "aliases": ["no ball", "noball", "overstep", "front foot"],
+    "category": "Extras",
+    "simpleDefinition": "An illegal delivery (most often the bowler's front foot crossing the crease line or a waist-high full toss) that gives the batting team 1 extra run plus a Free Hit.",
+    "analogy": "Like a foot-fault in tennis — the bowler stepped over the line, so the batter gets a bonus point and a free swing."
+  },
+  {
+    "term": "Wide",
+    "aliases": ["wide", "wide ball", "wd"],
+    "category": "Extras",
+    "simpleDefinition": "A delivery judged too far from the batter to hit with a normal shot, awarding 1 bonus run and requiring the bowler to re-bowl the ball.",
+    "analogy": "Like a ball outside the strike zone in baseball — it doesn't count as a legal pitch and gives a free run."
+  },
+  {
+    "term": "Yorker",
+    "aliases": ["yorker", "blockhole", "toe crusher"],
+    "category": "Bowling",
+    "simpleDefinition": "A fast delivery pitched right at the batter's feet or base of the stumps, making it very hard to get the bat underneath to hit for a boundary.",
+    "analogy": "Like a precision low corner kick jammed right under a defender's boots — almost impossible to loft cleanly."
+  },
+  {
+    "term": "Bouncer",
+    "aliases": ["bouncer", "short ball", "bumper"],
+    "category": "Bowling",
+    "simpleDefinition": "A fast short-pitched delivery that bounces halfway down the pitch and rises sharply toward the batter's chest or helmet.",
+    "analogy": "Like a high-and-tight fastball meant to push the batter back onto their heels."
+  },
+  {
+    "term": "Googly",
+    "aliases": ["googly", "wrong un", "wrong'un"],
+    "category": "Bowling",
+    "simpleDefinition": "A deceptive leg-spin delivery that spins the opposite way from what the batter expects based on the bowler's hand action.",
+    "analogy": "Like a magician's sleight of hand — the wrist looks like it will curl left, but the ball breaks sharp right."
+  },
+  {
+    "term": "Doosra",
+    "aliases": ["doosra"],
+    "category": "Bowling",
+    "simpleDefinition": "An off-spinner's surprise delivery that spins away from a right-handed batter instead of turning inward.",
+    "analogy": "Like a pitcher throwing a changeup with the exact same arm speed as a fastball, fooling the batter's timing."
+  },
+  {
+    "term": "Slower Ball",
+    "aliases": ["slower ball", "off cutter", "knuckle ball", "change of pace"],
+    "category": "Bowling",
+    "simpleDefinition": "A delivery bowled noticeably slower than a pacer's usual speed to deceive a batter who swings too early.",
+    "analogy": "Like a changeup in baseball — the batter commits early and swings at thin air."
+  },
+  {
+    "term": "Death Overs",
+    "aliases": ["death overs", "slog overs", "final overs", "end overs"],
+    "category": "T20 Format",
+    "simpleDefinition": "The final 4 to 5 overs (overs 16-20) of a T20 innings where batters swing aggressively for sixes and bowlers rely on yorkers and slower balls.",
+    "analogy": "Like the final two minutes of a tied basketball game — every single play carries massive pressure."
+  },
+  {
+    "term": "Required Run Rate (RRR)",
+    "aliases": ["rrr", "required run rate", "asking rate", "needed per over"],
+    "category": "Stats",
+    "simpleDefinition": "The average runs per over the chasing team must score from the remaining balls to win the match.",
+    "analogy": "Like the pace you need per kilometer to beat a marathon cutoff time."
+  },
+  {
+    "term": "Current Run Rate (CRR)",
+    "aliases": ["crr", "current run rate", "run rate", "rpo"],
+    "category": "Stats",
+    "simpleDefinition": "The batting team's average runs scored per over so far in the innings.",
+    "analogy": "Your current average speed on a road trip."
+  },
+  {
+    "term": "Strike Rate (SR)",
+    "aliases": ["strike rate", "sr", "batting strike rate"],
+    "category": "Stats",
+    "simpleDefinition": "For a batter, runs scored per 100 balls faced. A strike rate of 150 means 1.5 runs per ball.",
+    "analogy": "Like scoring efficiency per possession — shows how fast a batter scores."
+  },
+  {
+    "term": "Economy Rate",
+    "aliases": ["economy", "economy rate", "econ"],
+    "category": "Stats",
+    "simpleDefinition": "The average number of runs a bowler concedes per over (6 balls). Lower is better in T20.",
+    "analogy": "Like Goals Against Average in hockey — measures how stingy a bowler is."
+  },
+  {
+    "term": "Dot Ball",
+    "aliases": ["dot", "dot ball", "dots"],
+    "category": "Scoring",
+    "simpleDefinition": "A legal delivery from which zero runs are scored — recorded as a tiny dot in the scorebook.",
+    "analogy": "Like an incomplete pass that burns clock — huge win for the defense in T20."
+  },
+  {
+    "term": "Boundary (Four)",
+    "aliases": ["four", "boundary", "4"],
+    "category": "Scoring",
+    "simpleDefinition": "Hitting the ball so it bounces at least once before crossing or touching the outer boundary rope, scoring 4 runs.",
+    "analogy": "Like a ground-rule double that rolls all the way to the fence."
+  },
+  {
+    "term": "Maximum (Six)",
+    "aliases": ["six", "maximum", "6", "sixer"],
+    "category": "Scoring",
+    "simpleDefinition": "Hitting the ball cleanly over the boundary rope on the full without bouncing, scoring 6 runs.",
+    "analogy": "Like a home run over the outfield wall."
+  },
+  {
+    "term": "Hat-Trick",
+    "aliases": ["hat-trick", "hat trick", "hattrick", "three in three"],
+    "category": "Bowling",
+    "simpleDefinition": "When a bowler takes three wickets on three consecutive legal deliveries (even across two overs).",
+    "analogy": "Like scoring three goals in a row — rare and electrifying."
+  },
+  {
+    "term": "Duck",
+    "aliases": ["duck", "golden duck", "diamond duck"],
+    "category": "Dismissals",
+    "simpleDefinition": "Being dismissed without scoring any runs (0). A golden duck is getting out on your very first ball.",
+    "analogy": "Like a scoreboard bagel — zero runs and walking back to the dugout."
+  },
+  {
+    "term": "Bowled",
+    "aliases": ["bowled", "castled", "clean bowled"],
+    "category": "Dismissals",
+    "simpleDefinition": "When the bowler's delivery hits the stumps and dislodges at least one bail, dismissing the batter immediately.",
+    "analogy": "Pure bullseye — the ball beats the bat and knocks the pins down."
+  },
+  {
+    "term": "Caught",
+    "aliases": ["caught", "catch", "caught behind", "slip catch"],
+    "category": "Dismissals",
+    "simpleDefinition": "When a batter hits the ball and a fielder catches it cleanly before it touches the ground.",
+    "analogy": "Like a fly-out in baseball."
+  },
+  {
+    "term": "Run-Out",
+    "aliases": ["run out", "run-out", "runout", "direct hit"],
+    "category": "Dismissals",
+    "simpleDefinition": "When fielders break the stumps with the ball while a batter is outside their safe crease line attempting a run.",
+    "analogy": "Like getting tagged out between bases before reaching the bag."
+  },
+  {
+    "term": "Stumped",
+    "aliases": ["stumped", "stumping"],
+    "category": "Dismissals",
+    "simpleDefinition": "When the wicketkeeper knocks off the bails with the ball while the batter steps out of their crease and misses the shot.",
+    "analogy": "Like getting caught off your base by a lightning-fast catcher."
+  },
+  {
+    "term": "Crease",
+    "aliases": ["crease", "popping crease", "safe ground"],
+    "category": "Field & Equipment",
+    "simpleDefinition": "The white painted line in front of the stumps that acts as the safe zone for batters and the front-foot limit for bowlers.",
+    "analogy": "Like the safe base line — stay behind it and you can't be run out."
+  },
+  {
+    "term": "Bails",
+    "aliases": ["bails", "zings", "led bails"],
+    "category": "Field & Equipment",
+    "simpleDefinition": "The two small wooden/LED pieces resting on top of the three vertical stumps; one must fall off for a wicket to count.",
+    "analogy": "Like the crossbar sensors that light up the instant the frame is hit."
+  },
+  {
+    "term": "Wicketkeeper",
+    "aliases": ["wicketkeeper", "keeper", "wk", "gloves"],
+    "category": "Positions",
+    "simpleDefinition": "The specialist fielder wearing padded gloves standing directly behind the stumps to catch edges and effect stumpings.",
+    "analogy": "The cricket equivalent of a baseball catcher."
+  },
+  {
+    "term": "Slip",
+    "aliases": ["slip", "first slip", "gully", "cordon"],
+    "category": "Positions",
+    "simpleDefinition": "Close-in catchers stationed next to the wicketkeeper to catch balls nicked off the outer edge of the bat.",
+    "analogy": "Like infielders crouched tight ready for a deflection."
+  },
+  {
+    "term": "Deep Mid-Wicket",
+    "aliases": ["mid wicket", "mid-wicket", "cow corner"],
+    "category": "Positions",
+    "simpleDefinition": "The outfield region on the leg side where batters commonly launch big pull and slog-sweep shots.",
+    "analogy": "Deep left-center field for a right-handed power hitter."
+  },
+  {
+    "term": "Extra Cover",
+    "aliases": ["cover", "extra cover", "covers"],
+    "category": "Positions",
+    "simpleDefinition": "The off-side region diagonally in front of the batter, famous for crisp, classic drives.",
+    "analogy": "Right-center gap for a right-handed batter."
+  },
+  {
+    "term": "Fine Leg",
+    "aliases": ["fine leg", "short fine leg", "long leg"],
+    "category": "Positions",
+    "simpleDefinition": "The fielding area behind the batter on the leg side, guarding against glances and scoop shots.",
+    "analogy": "Behind-the-shoulder zone guarding cheeky deflections."
+  },
+  {
+    "term": "Third Man",
+    "aliases": ["third man", "short third"],
+    "category": "Positions",
+    "simpleDefinition": "The fielding zone behind point on the off side that stops late cuts and outside edges.",
+    "analogy": "Safety net behind the slips for angled deflections."
+  },
+  {
+    "term": "Long-On & Long-Off",
+    "aliases": ["long on", "long-on", "long off", "long-off", "straight boundary"],
+    "category": "Positions",
+    "simpleDefinition": "Deep outfielders stationed straight down the ground on either side of the sightscreen to catch big straight sixes.",
+    "analogy": "Deep center fielders patrolling the straightaway fence."
+  },
+  {
+    "term": "Maiden Over",
+    "aliases": ["maiden", "maiden over"],
+    "category": "Bowling",
+    "simpleDefinition": "An entire over of 6 legal deliveries where zero runs are scored off the bat (or extras by the bowler).",
+    "analogy": "A shutout inning in baseball — rare gold in T20."
+  },
+  {
+    "term": "Over",
+    "aliases": ["over", "6 balls", "overs"],
+    "category": "T20 Format",
+    "simpleDefinition": "A set of 6 legal deliveries bowled by one bowler from one end of the pitch. Each T20 innings has 20 overs.",
+    "analogy": "Like a set or round of 6 pitches before rotating pitchers."
+  },
+  {
+    "term": "Innings",
+    "aliases": ["innings", "first innings", "second innings", "chase"],
+    "category": "T20 Format",
+    "simpleDefinition": "One team's turn to bat (up to 20 overs or 10 wickets). The second innings is the chase against the first team's total.",
+    "analogy": "Like the top and bottom halves of a game — one sets the score, the other chases it."
+  },
+  {
+    "term": "Target",
+    "aliases": ["target", "to win", "chase target"],
+    "category": "Scoring",
+    "simpleDefinition": "One run more than the first-innings score, which the chasing team must reach to win.",
+    "analogy": "The exact finish-line score needed to take the win."
+  },
+  {
+    "term": "Bye & Leg-Bye",
+    "aliases": ["bye", "leg bye", "leg-bye", "lb"],
+    "category": "Extras",
+    "simpleDefinition": "Runs taken when the ball misses the bat (bye) or hits the batter's body/pads without hitting the bat (leg-bye) and the batters run.",
+    "analogy": "Like advancing bases on a passed ball — counts for the team, not the batter's personal stats."
+  },
+  {
+    "term": "Seam & Swing",
+    "aliases": ["seam", "swing", "inswinger", "outswinger"],
+    "category": "Bowling",
+    "simpleDefinition": "Swing is the ball curving in the air; seam is the ball deviating sideways off the pitch thanks to its raised stitched seam.",
+    "analogy": "Swing is a curveball in flight; seam is a wicked bounce off a crack in the court."
+  },
+  {
+    "term": "Spin (Off-Spin / Leg-Spin)",
+    "aliases": ["spin", "off spin", "leg spin", "spinner", "turn"],
+    "category": "Bowling",
+    "simpleDefinition": "Slower bowling where fingers or wrist impart heavy rotation so the ball sharply changes direction after bouncing.",
+    "analogy": "Like heavy topspin or sidespin on a tennis ball that bites off the court."
+  },
+  {
+    "term": "Beamer",
+    "aliases": ["beamer", "high full toss", "waist high"],
+    "category": "Bowling",
+    "simpleDefinition": "A dangerous full toss bowled above waist height without bouncing — automatically a no-ball and a warning to the bowler.",
+    "analogy": "Like an illegal high brushback pitch that draws an immediate umpire warning."
+  },
+  {
+    "term": "Mankad (Run Out Backing Up)",
+    "aliases": ["mankad", "backing up", "non striker run out"],
+    "category": "Dismissals",
+    "simpleDefinition": "When the bowler runs out the non-striker before releasing the ball because the non-striker left their crease early to steal a head start.",
+    "analogy": "Like picking off a runner taking too big a lead off first base."
+  },
+  {
+    "term": "Impact Player / Substitute",
+    "aliases": ["impact player", "sub", "concussion sub"],
+    "category": "T20 Format",
+    "simpleDefinition": "A tactical substitute rule in some T20 leagues allowing a team to bring in a fresh specialist batter or bowler mid-match.",
+    "analogy": "Like bringing in a designated hitter or closer off the bench."
+  },
+  {
+    "term": "Umpire's Call",
+    "aliases": ["umpires call", "umpire's call", "margin of error"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "In DRS, when ball-tracking shows the ball clipping less than 50% of the stumps (within tracking margin of error), the original umpire's decision stands and the team keeps its review.",
+    "analogy": "Like 'call stands' on a razor-thin replay — too close to overturn, and you don't lose your challenge."
+  },
+  {
+    "term": "UltraEdge / Snicko",
+    "aliases": ["ultraedge", "snicko", "spike", "edge"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "Stump-microphone waveform tech used in DRS to detect tiny sound spikes when the ball kisses the bat or gloves.",
+    "analogy": "Like a lie-detector audio graph proving whether the ball brushed the bat."
+  },
+  {
+    "term": "Scoop / Dilscoop / Ramp",
+    "aliases": ["scoop", "ramp", "dilscoop", "lap shot"],
+    "category": "Batting",
+    "simpleDefinition": "An inventive T20 shot where the batter drops low and flicks the ball straight over the wicketkeeper's head for four or six.",
+    "analogy": "Like a cheeky chip shot over a charging goalkeeper."
+  },
+  {
+    "term": "Switch Hit & Reverse Sweep",
+    "aliases": ["switch hit", "reverse sweep", "reverse"],
+    "category": "Batting",
+    "simpleDefinition": "Shots where a batter reverses their grip/stance mid-delivery to hit the ball toward the opposite side of the field.",
+    "analogy": "Like a right-handed hitter suddenly batting lefty mid-swing to beat the defensive shift."
+  },
+  {
+    "term": "Pull & Hook",
+    "aliases": ["pull", "pull shot", "hook", "hook shot"],
+    "category": "Batting",
+    "simpleDefinition": "Horizontal-bat power shots hit against short-pitched deliveries to launch the ball across to the leg-side boundary.",
+    "analogy": "Like crushing a chest-high pitch into deep left field."
+  },
+  {
+    "term": "Cover Drive",
+    "aliases": ["cover drive", "drive", "straight drive"],
+    "category": "Batting",
+    "simpleDefinition": "A textbook front-foot shot played with a straight bat that sends the ball racing along the grass through the off-side.",
+    "analogy": "The crispest, cleanest forehand winner in cricket."
+  },
+  {
+    "term": "Top Edge / Leading Edge",
+    "aliases": ["top edge", "leading edge", "nick", "outside edge", "inside edge"],
+    "category": "Batting",
+    "simpleDefinition": "When the batter mistimes a shot and the ball strikes the rim or side of the bat instead of the sweet spot, often flying up for an easy catch.",
+    "analogy": "Like hitting off the frame of a tennis racket — unpredictable and risky."
+  },
+  {
+    "term": "Middle Order & Finisher",
+    "aliases": ["middle order", "finisher", "top order", "tailender"],
+    "category": "Positions",
+    "simpleDefinition": "Top order bats overs 1-6; middle order (batters 4-6) stabilizes or accelerates; the finisher specializes in closing out tight death-over chases.",
+    "analogy": "Like your sixth man and clutch closer in basketball."
+  },
+  {
+    "term": "All-Rounder",
+    "aliases": ["all-rounder", "all rounder", "allrounder"],
+    "category": "Positions",
+    "simpleDefinition": "A versatile player skilled at both batting and bowling, hugely valuable in T20 and fantasy cricket.",
+    "analogy": "A true two-way player who dominates both offense and defense."
+  },
+  {
+    "term": "Partnership",
+    "aliases": ["partnership", "stand", "century stand"],
+    "category": "Stats",
+    "simpleDefinition": "The combined runs added by two batters while batting together before one is dismissed.",
+    "analogy": "Like a scoring run shared by a duo before the defense breaks them up."
+  },
+  {
+    "term": "Retired Hurt / Retired Out",
+    "aliases": ["retired hurt", "retired out"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "A batter leaving the pitch mid-innings due to injury (can return later) or tactical substitution (retired out, counts as a wicket).",
+    "analogy": "An injury timeout vs forfeiting an at-bat for a pinch hitter."
+  },
+  {
+    "term": "Sightscreen",
+    "aliases": ["sightscreen", "sight screen"],
+    "category": "Field & Equipment",
+    "simpleDefinition": "The large black (in white-ball T20) screen behind the bowler so the batter can clearly spot the white ball coming out of the bowler's hand.",
+    "analogy": "Like the dark batter's eye backdrop in center field of a baseball stadium."
+  },
+  {
+    "term": "Dew Factor",
+    "aliases": ["dew", "dew factor", "wet ball"],
+    "category": "Conditions",
+    "simpleDefinition": "Nighttime moisture on the grass that makes the ball slippery for bowlers and easier to hit, often favoring teams chasing in evening T20s.",
+    "analogy": "Playing on slick evening turf where defenders lose grip."
+  },
+  {
+    "term": "Pitch / Track",
+    "aliases": ["pitch", "flat track", "turning track", "22 yards"],
+    "category": "Conditions",
+    "simpleDefinition": "The 22-yard strip in the center of the ground. A 'flat track' favors batters with even bounce; a 'turning track' helps spin bowlers.",
+    "analogy": "Like clay vs grass courts in tennis — the surface completely changes the strategy."
+  },
+  {
+    "term": "Follow-On (Not in T20)",
+    "aliases": ["follow on", "follow-on"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "A multi-day Test cricket rule forcing a trailing team to bat again immediately; does not exist in single-innings T20 matches.",
+    "analogy": "Only exists in 5-day Test cricket, never in T20."
+  },
+  {
+    "term": "Super Sub / Concussion Sub",
+    "aliases": ["concussion substitute", "concussion sub"],
+    "category": "Rules & Tech",
+    "simpleDefinition": "A like-for-like replacement player allowed if a cricketer suffers a head impact or concussion during the match.",
+    "analogy": "An emergency injury replacement with matching skill role."
+  }
+]
+
